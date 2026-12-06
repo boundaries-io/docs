@@ -1,72 +1,34 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Nearsight",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#b81d83",
+    "light": "#d6118e",
+    "dark": "#952282"
+  },
+  "background": {
+    "color": {
+      "light": "#f4f4f4",
+      "dark": "#1c1a22"
+    }
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "tabs": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
+        "tab": "Guides",
+        "groups": [
+          { "group": "Getting Started", "pages": ["index", "authentication", "quickstart"] },
+          { "group": "Nearsight Agents", "pages": ["exception-watchdog"] }
         ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      },
+      { "tab": "Nearsight API", "openapi": "nearsight-openapi.json" }
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
-  }
+  "navbar": {
+    "links": [{ "label": "Support", "href": "mailto:jeryl.cook@nearsight.ai" }],
+    "primary": { "type": "button", "label": "Get API Key", "href": "https://nearsight.ai" }
+  },
+  "description": "Nearsight is vendor-neutral spatial intelligence built for AI agents. It takes live positions from any tracking source and any kind of asset (vehicles, equipment, devices, people, shipments) and turns them into something Claude, ChatGPT, or any MCP-capable agent can reason over: where it is, where it's been, and what happened nearby."
 }
